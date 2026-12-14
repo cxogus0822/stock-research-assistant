@@ -1,0 +1,14 @@
+[Unit]
+Description=US equity briefing before regular market open
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+Environment=PATH=/usr/local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.us_briefing tick
+TimeoutStartSec=19min
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true

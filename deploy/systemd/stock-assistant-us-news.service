@@ -1,0 +1,12 @@
+[Unit]
+Description=Archive US issuer and policy originals across weekends
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.us_briefing collect
+TimeoutStartSec=5min
+UMask=0077
+NoNewPrivileges=true

@@ -1,0 +1,12 @@
+[Unit]
+Description=Check US pre-open briefing schedule with DST and exchange calendar
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00
+OnBootSec=90s
+Persistent=true
+AccuracySec=1s
+Unit=stock-assistant-us.service
+
+[Install]
+WantedBy=timers.target

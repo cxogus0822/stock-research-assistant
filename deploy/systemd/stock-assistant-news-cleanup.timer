@@ -1,0 +1,11 @@
+[Unit]
+Description=Weekly seven-day domestic news retention
+
+[Timer]
+OnCalendar=Sun *-*-* 03:00:00 Asia/Seoul
+Persistent=true
+AccuracySec=1min
+Unit=stock-assistant-news-cleanup.service
+
+[Install]
+WantedBy=timers.target

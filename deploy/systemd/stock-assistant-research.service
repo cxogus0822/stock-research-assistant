@@ -1,0 +1,17 @@
+[Unit]
+Description=Collect public market data and audit frozen research (no broker or trading)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -B -m scripts.audit_autotrade --collect
+TimeoutStartSec=10min
+UMask=0077
+NoNewPrivileges=true
+# Yield CPU and storage bandwidth to the existing Discord/briefing services.
+Nice=10
+CPUWeight=10
+IOWeight=10
+IOSchedulingClass=idle

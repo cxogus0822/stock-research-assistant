@@ -1,0 +1,20 @@
+# REVIEW TEMPLATE ONLY. Do not install/start before coordinated legacy drain.
+[Unit]
+Description=Stock assistant local broker descriptor guardian (no broker HTTP)
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.broker_guardian --root %t/stock-assistant-broker
+ExecStartPost=/opt/soxl-research-terminal/.venv/bin/python -m scripts.broker_guard_ready --root %t/stock-assistant-broker --timeout 5
+TimeoutStartSec=10s
+TimeoutStopSec=180s
+KillMode=control-group
+SendSIGKILL=no
+Restart=no
+UMask=0077
+NoNewPrivileges=true
+# Do not add RuntimeDirectory cleanup: clients may retain this root and leases.
+
+[Install]
+WantedBy=default.target

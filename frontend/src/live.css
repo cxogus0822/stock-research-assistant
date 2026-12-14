@@ -1,0 +1,237 @@
+.live-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+  border: 1px solid #3c5877;
+  border-radius: 14px;
+  background: #16283d;
+  color: #d4e5ff;
+}
+.live-banner.active {
+  background: #392027;
+  color: #ffc3c3;
+  border-color: #8f4d58;
+}
+.live-banner b,
+.live-banner span {
+  display: block;
+}
+.live-banner span {
+  margin-top: 6px;
+  line-height: 1.6;
+  font-size: 13px;
+}
+.live-banner button {
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.live-intro {
+  display: flex;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid #3c5877;
+  background: #16283d;
+  border-radius: 14px;
+}
+.live-intro svg {
+  flex-shrink: 0;
+  color: #91baff;
+}
+.live-intro h2 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+.live-intro p,
+.live-actions p {
+  line-height: 1.8;
+  color: #bfcede;
+  margin: 8px 0;
+}
+.live-page .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.live-page .stats-grid .metric {
+  display: block;
+}
+.live-page .two-col {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.live-form {
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.live-form label,
+.live-review label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.live-form input,
+.live-form select,
+.live-review input:not([type="checkbox"]) {
+  width: 100%;
+  border: 1px solid #4d647c;
+  border-radius: 8px;
+  background: #111b25;
+  padding: 12px;
+  color: #e5eef7;
+  font-size: 16px;
+}
+.live-form small {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #b0c1d4;
+}
+.live-form-note {
+  grid-column: 1/-1;
+  font-size: 13px;
+  color: #b9cce0;
+  line-height: 1.8;
+  margin: 0;
+}
+.live-form button {
+  grid-column: 1/-1;
+  padding: 14px;
+}
+.live-actions {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.live-actions p {
+  margin: 0;
+  font-size: 14px;
+}
+.live-actions button {
+  padding: 13px;
+}
+.live-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 22px;
+  border-radius: 12px;
+  border: 1px solid #916f3f;
+  color: #f2d09e;
+  background: #30291e;
+  line-height: 1.7;
+}
+.live-status svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.live-status p {
+  margin: 6px 0 0;
+  font-size: 13px;
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: #15274488;
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.live-review {
+  color: #e5eef7;
+  border: 1px solid #52677e;
+  position: relative;
+  width: min(570px, 100%);
+  max-height: 90dvh;
+  overflow: auto;
+  border-radius: 18px;
+  background: #111b25;
+  padding: 32px;
+  box-shadow: 0 25px 90px #14254255;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.live-review:not([open]) {
+  display: none;
+}
+.live-review::backdrop {
+  background: #000a;
+  backdrop-filter: blur(3px);
+}
+.live-review h2,
+.live-review p {
+  margin: 0;
+  line-height: 1.7;
+}
+.live-review p {
+  font-size: 14px;
+  color: #bfcede;
+}
+.live-review .facts {
+  padding: 0;
+}
+.live-review .live-close {
+  position: absolute;
+  right: 18px;
+  top: 14px;
+}
+.live-review .live-checkbox {
+  flex-direction: row;
+  align-items: flex-start;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.live-checkbox input {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.live-review > button:not(.live-close) {
+  padding: 14px;
+}
+.live-page td small {
+  display: block;
+  max-width: 260px;
+  white-space: normal;
+  line-height: 1.6;
+}
+@media (max-width: 1100px) {
+  .live-page .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .live-page .two-col {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .live-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .live-form {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  .live-page .stats-grid {
+    gap: 10px;
+  }
+  .live-review {
+    padding: 25px 20px;
+  }
+}

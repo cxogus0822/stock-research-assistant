@@ -1,0 +1,40 @@
+# Private settings (only templates may be committed)
+.env
+.env.*
+!.env.example
+!.env.analysis.example
+*.pem
+*.key
+*.p12
+*.pfx
+.auth/
+.aws/
+.codex/
+.claude/
+.agents/
+# Runtime and generated research
+/data/*
+!/data/.gitkeep
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pid
+*.zip
+MIGRATION_MANIFEST.json
+market-diagnostics-latest.json
+# Dependencies/build/cache
+.venv/
+.tools/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.tsbuildinfo
+.coverage
+coverage.xml
+.DS_Store
+Thumbs.db

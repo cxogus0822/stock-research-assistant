@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily analysis input retention
+
+[Timer]
+OnCalendar=*-*-* 03:30:00 Asia/Seoul
+Persistent=true
+AccuracySec=1min
+Unit=stock-assistant-analysis-cleanup.service
+
+[Install]
+WantedBy=timers.target

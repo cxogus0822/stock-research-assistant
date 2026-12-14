@@ -1,0 +1,11 @@
+[Unit]
+Description=Start the configured PAPER account after the first 15 US regular minutes
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09:45:15 America/New_York
+Persistent=true
+AccuracySec=1s
+Unit=stock-assistant-noise-paper.service
+
+[Install]
+WantedBy=timers.target

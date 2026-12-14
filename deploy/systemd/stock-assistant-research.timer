@@ -1,0 +1,11 @@
+[Unit]
+Description=Preserve research data after each US trading day
+
+[Timer]
+OnCalendar=Tue..Sat *-*-* 06:10:00 Asia/Seoul
+Persistent=true
+AccuracySec=1min
+Unit=stock-assistant-research.service
+
+[Install]
+WantedBy=timers.target

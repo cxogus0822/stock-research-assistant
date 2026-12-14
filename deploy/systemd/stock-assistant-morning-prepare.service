@@ -1,0 +1,17 @@
+[Unit]
+Description=Collect and analyze Korean morning briefing (no trading)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+Environment=PATH=/usr/local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.morning_briefing prepare
+TimeoutStartSec=29min
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+# The five-minute timer consults the durable retry state. Do not layer a second
+# 90-second restart loop over authentication/usage/validation failures.
+Restart=no

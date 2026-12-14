@@ -1,0 +1,19 @@
+[Unit]
+Description=One persistent Noise PAPER account (real market reads, no live orders)
+After=network-online.target stock-assistant-broker-guardian.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -B -m scripts.noise_paper_campaign tick --campaign-root /opt/soxl-research-terminal/data/noise-paper-campaign --start-paper
+Restart=no
+TimeoutStopSec=180s
+KillMode=control-group
+SendSIGKILL=no
+UMask=0077
+NoNewPrivileges=true
+Nice=10
+CPUWeight=10
+IOWeight=10
+IOSchedulingClass=idle

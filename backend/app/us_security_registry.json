@@ -1,0 +1,420 @@
+{
+  "AFBI": {
+    "isin": "US00832E1038",
+    "name": "Affinity Bancshares, Inc.",
+    "cik": "1823406",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1823406/000135445726000771/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "ALOT": {
+    "isin": "US04638F1084",
+    "name": "AstroNova, Inc.",
+    "cik": "8146",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/8146/000135445726000831/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "APGE": {
+    "isin": "US03770N1019",
+    "name": "Apogee Therapeutics, Inc.",
+    "cik": "1974640",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1974640/000135445726000853/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "ATAI": {
+    "isin": "US04650F1012",
+    "name": "AtaiBeckley Inc.",
+    "cik": "2081043",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다. 현재 발행인 CIK는 2081043이며 과거 네덜란드 법인 CIK 1840904와 구분합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2081043/000135445726000870/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "AVB": {
+    "isin": "US0534841012",
+    "name": "AVALONBAY COMMUNITIES INC",
+    "cik": "915912",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/915912/000087666126000689/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "CRNX": {
+    "isin": "US22663K1079",
+    "name": "Crinetics Pharmaceuticals, Inc.",
+    "cik": "1658247",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1658247/000135445726000839/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "EA": {
+    "isin": "US2855121099",
+    "name": "ELECTRONIC ARTS INC.",
+    "cik": "712515",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/712515/000135445726000757/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "ELSE": {
+    "isin": "US2852331022",
+    "name": "ELECTRO SENSORS INC",
+    "cik": "351789",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/351789/000135445726000746/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "FBRX": {
+    "isin": "US34962G2084",
+    "name": "Forte Biosciences, Inc.",
+    "cik": "1419041",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1419041/000135445726000824/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "JMG": {
+    "isin": "VGG5146R1073",
+    "name": "JM Group Ltd",
+    "cik": "2049717",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2049717/000114331326000035/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "LBRDA": {
+    "isin": "US5303071071",
+    "name": "Liberty Broadband Corp",
+    "cik": "1611983",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1611983/000135445726000811/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "LBRDK": {
+    "isin": "US5303073051",
+    "name": "Liberty Broadband Corp",
+    "cik": "1611983",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1611983/000135445726000811/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "LBRDP": {
+    "isin": "US5303075031",
+    "name": "Liberty Broadband Corp",
+    "cik": "1611983",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다. 보통주가 아닌 Series A 우선주이며 Charter 우선주로 전환됐습니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1611983/000135445726000811/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "LEG": {
+    "isin": "US5246601075",
+    "name": "LEGGETT & PLATT INC",
+    "cik": "58492",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/58492/000087666126000712/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "LPSN": {
+    "isin": "US5381463091",
+    "name": "LIVEPERSON INC",
+    "cik": "1102993",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1102993/000135445726000857/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "MDV": {
+    "isin": "US60784B1017",
+    "name": "MODIV INDUSTRIAL, INC.",
+    "cik": "1645873",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1645873/000087666126000679/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "NUTR": {
+    "isin": "US67119K1025",
+    "name": "NUSATRIP Inc",
+    "cik": "2006468",
+    "status": "SUSPENDED",
+    "reason": "Nasdaq 상장폐지 결정에 항소하지 않으며 2026-08-12 거래정지, OTC 호가 추진. Nasdaq ACTIVE 종목으로 취급하지 않습니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2006468/000149315226036635/form8-k.htm",
+      "https://investors.nusatrip.com/"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "ORLA": {
+    "isin": "CA68634K1066",
+    "name": "Orla Mining Ltd.",
+    "cik": "1680056",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1680056/000114331326000045/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "PLTS": {
+    "isin": "KYG712641086",
+    "name": "Platinum Analytics Cayman Ltd",
+    "cik": "2053033",
+    "status": "SUSPENDED",
+    "reason": "2026-09-21 Nasdaq 상장폐지 심리 결정, 09-23 거래정지. 추가 재심 요청은 정지·상장폐지를 유예하지 않습니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2053033/000149315226044418/form6-k.htm"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "PNFP-C": {
+    "isin": "US72348N5059",
+    "name": "Pinnacle Financial Partners, Inc.",
+    "cik": "2082866",
+    "status": "PREFERRED",
+    "reason": "6.75% Series C 우선주 1/40 지분의 예탁주식입니다. SEC 표기는 PNFP-PC이며 보통주 조사 범위에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2082866/000208286626000082/pnfp-20260630.htm"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "QMMM": {
+    "isin": "KYG7309R1149",
+    "name": "QMMM Holdings Ltd",
+    "cik": "1971542",
+    "status": "SUSPENDED",
+    "reason": "2026-09-09 연차보고서에서 Nasdaq 상장폐지 결정과 거래정지 지속을 확인했습니다. 09-29 실적 공시는 거래 재개 공시가 아닙니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1971542/000149315226041981/form20-f.htm",
+      "https://www.sec.gov/Archives/edgar/data/1971542/000149315226044866/form6-k.htm"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "RMAX": {
+    "isin": "US75524W1080",
+    "name": "RE/MAX Holdings, Inc.",
+    "cik": "1581091",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1581091/000087666126000703/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "SKYT": {
+    "isin": "US83089J1088",
+    "name": "SkyWater Technology, LLC",
+    "cik": "1819974",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1819974/000135445726000745/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "TALK": {
+    "isin": "US87427V1035",
+    "name": "Talkspace, Inc.",
+    "cik": "1803901",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1803901/000135445726000793/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "TWO": {
+    "isin": "US90187B8046",
+    "name": "TWO HARBORS INVESTMENT CORP.",
+    "cik": "1465740",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1465740/000087666126000705/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "WBS": {
+    "isin": "US9478901096",
+    "name": "WEBSTER FINANCIAL CORP",
+    "cik": "801337",
+    "status": "DELISTED",
+    "reason": "거래소가 해당 주식의 상장폐지 Form 25-NSE를 제출했습니다. 증권사 ACTIVE 표시와 불일치하여 신규 관찰 후보에서 제외합니다.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/801337/000087666126000696/primary_doc.xml"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": false
+  },
+  "ASBH": {
+    "isin": "US02940M1009",
+    "name": "American Savings Bank, National Association",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "OCC",
+    "filings_url": "https://ir.asbhawaii.com/overview/default.aspx",
+    "reason": "OCC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://ir.asbhawaii.com/overview/default.aspx",
+      "https://occ.secureocp.com/App/ReadingRoom.aspx"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  },
+  "FRBA": {
+    "isin": "US31931U1025",
+    "name": "First Bank",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "FDIC",
+    "filings_url": "https://frba.q4ir.com/financials/sec-filings/default.aspx",
+    "reason": "FDIC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://frba.q4ir.com/financials/sec-filings/default.aspx",
+      "https://frba.q4ir.com/overview/"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  },
+  "HIFS": {
+    "isin": "US4333231029",
+    "name": "Hingham Institution for Savings",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "FDIC",
+    "filings_url": "https://www.hinghamsavings.com/investor-materials",
+    "reason": "FDIC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://www.hinghamsavings.com/investor-materials"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  },
+  "NBN": {
+    "isin": "US66405S1006",
+    "name": "Northeast Bank",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "FDIC",
+    "filings_url": "https://investor.northeastbank.com/financial-information/fdic",
+    "reason": "FDIC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://investor.northeastbank.com/financial-information/fdic",
+      "https://investor.northeastbank.com/"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  },
+  "RCBC": {
+    "isin": "US76803X1063",
+    "name": "River City Bank",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "FDIC",
+    "filings_url": "https://investors.rivercitybank.com/financial-information/fdic-filings",
+    "reason": "FDIC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://investors.rivercitybank.com/financial-information/fdic-filings",
+      "https://investors.rivercitybank.com/news-releases/news-release-details/river-city-bank-announces-closing-initial-public-offering"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  },
+  "SSBI": {
+    "isin": "US8662642037",
+    "name": "Summit State Bank",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "FDIC",
+    "filings_url": "https://summitstatebank.com/investors-documents.php",
+    "reason": "FDIC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://summitstatebank.com/investors-documents.php",
+      "https://www.summitstatebank.com/pdf/2024ProxyStatementFinalFDICFiling.pdf"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  },
+  "TOWN": {
+    "isin": "US89214P1093",
+    "name": "TowneBank",
+    "cik": null,
+    "status": "BANK_REGULATOR",
+    "regulator": "FDIC",
+    "filings_url": "https://investor.townebank.com/financials/filing-documents/default.aspx",
+    "reason": "FDIC에 증권 공시를 제출하는 은행입니다. SEC 티커 목록에 없다는 이유로 조사에서 제외하지 않습니다. 공식 은행 공시 경로를 별도로 사용합니다.",
+    "sources": [
+      "https://investor.townebank.com/financials/filing-documents/default.aspx",
+      "https://investor.townebank.com/financials/quarterly-results/default.aspx"
+    ],
+    "checked_on": "2026-09-30",
+    "research_eligible": true
+  }
+}

@@ -1,0 +1,126 @@
+.decision-panel {
+  padding: 20px;
+  display: grid;
+  gap: 18px;
+}
+.decision-lead {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.decision-lead > div {
+  display: grid;
+  gap: 6px;
+}
+.decision-lead strong {
+  font-size: 30px;
+}
+.decision-scores {
+  text-align: right;
+  align-content: center;
+}
+.decision-scores small,
+.decision-costs small {
+  color: #aabccc;
+  font-size: 12px;
+}
+.decision-costs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.decision-costs > div {
+  display: grid;
+  gap: 7px;
+  background: #15212c;
+  border: 1px solid #2c4052;
+  border-radius: 10px;
+  padding: 14px;
+}
+.decision-costs span {
+  color: #b9cbd9;
+  font-size: 12px;
+}
+.decision-costs b {
+  font-size: 19px;
+}
+.decision-reasons {
+  padding-left: 20px;
+  margin: 0;
+  line-height: 1.8;
+  color: #d4e0e9;
+}
+.decision-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.decision-strip span {
+  width: 20px;
+  height: 23px;
+  border-radius: 3px;
+  text-align: center;
+  line-height: 23px;
+  background: #334250;
+  color: #dde7ef;
+  font-size: 11px;
+}
+.decision-strip .buy {
+  background: #155940;
+  color: #9bf2c7;
+}
+.decision-strip .sell {
+  background: #74343b;
+  color: #ffd0d5;
+}
+.decision-strip .blocked {
+  background: #7b561c;
+  color: #ffe0a2;
+}
+.decision-amber {
+  color: #f4c779;
+}
+.decision-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  border-top: 1px solid #2c4052;
+  padding-top: 16px;
+}
+.decision-controls label {
+  display: grid;
+  gap: 8px;
+  font-size: 12px;
+}
+.decision-panel details > summary {
+  cursor: pointer;
+  color: #c1dafa;
+  margin-bottom: 14px;
+}
+.decision-panel details > .table-wrap {
+  margin-top: 16px;
+}
+.decision-panel .tiny {
+  margin: 0;
+  line-height: 1.7;
+}
+@media (max-width: 900px) {
+  .decision-costs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .decision-panel {
+    padding: 12px;
+  }
+  .decision-lead {
+    flex-direction: column;
+  }
+  .decision-scores {
+    text-align: left;
+  }
+  .decision-costs b {
+    font-size: 15px;
+  }
+}

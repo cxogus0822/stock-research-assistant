@@ -1,0 +1,10 @@
+[Unit]
+Description=Prune expired analysis inputs and caches, preserve reports and orders
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.prune_analysis_data --apply
+TimeoutStartSec=15min
+UMask=0077
+NoNewPrivileges=true

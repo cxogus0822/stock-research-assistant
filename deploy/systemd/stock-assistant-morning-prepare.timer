@@ -1,0 +1,12 @@
+[Unit]
+Description=Start or resume Korean briefing work every five minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00 Asia/Seoul
+OnBootSec=60s
+Persistent=true
+AccuracySec=1s
+Unit=stock-assistant-morning-prepare.service
+
+[Install]
+WantedBy=timers.target

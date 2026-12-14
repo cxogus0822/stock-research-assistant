@@ -1,0 +1,12 @@
+[Unit]
+Description=Archive rolling US public feeds every 15 minutes including holidays
+
+[Timer]
+OnCalendar=*-*-* *:02/15:00
+OnBootSec=3min
+Persistent=true
+AccuracySec=10s
+Unit=stock-assistant-us-news.service
+
+[Install]
+WantedBy=timers.target

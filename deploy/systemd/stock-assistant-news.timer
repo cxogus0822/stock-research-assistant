@@ -1,0 +1,12 @@
+[Unit]
+Description=Keep weekend and holiday public news originals
+
+[Timer]
+OnCalendar=*-*-* *:15:00 Asia/Seoul
+OnBootSec=2min
+Persistent=true
+AccuracySec=15s
+Unit=stock-assistant-news.service
+
+[Install]
+WantedBy=timers.target

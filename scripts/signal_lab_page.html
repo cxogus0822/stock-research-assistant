@@ -1,0 +1,59 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOXL 신호 분석실</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#17243b;font:15px/1.75 "Malgun Gothic",sans-serif}main{max-width:1200px;margin:32px auto;padding:0 24px}a{color:#2563eb}h1{font-size:32px;line-height:1.4}h2{font-size:21px;margin-top:0}p,small{color:#607087}.tag{color:#2563eb;font-size:13px;font-weight:700}section,.card{background:white;border:1px solid #dfe5ee;border-radius:16px;padding:24px;margin:20px 0}.notice{background:#edf4ff;border-color:#cbdcff}.controls{display:flex;gap:18px;flex-wrap:wrap}.controls label{display:flex;flex-direction:column;gap:6px;font-size:13px}select,button{padding:10px 13px;border:1px solid #cbd5e1;background:white;border-radius:8px;color:#17243b;font:inherit;max-width:100%}button{cursor:pointer}button:hover{background:#edf4ff}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{margin:0}.card strong{display:block;font-size:27px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{border-bottom:1px solid #edf0f5;padding:12px 10px;text-align:right}th{font-size:12px;color:#64748b}th:first-child,td:first-child{text-align:left}.loss{color:#c7495b}.gain{color:#2563eb}.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.columns section{min-width:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.9 "Malgun Gothic",sans-serif}.legend{font-size:13px;color:#64748b}details{margin:24px 0}svg{width:100%;display:block}.muted{color:#64748b}.active{background:#edf4ff}#event-selector{width:100%}@media(max-width:740px){main{padding:0 14px}h1{font-size:25px}.cards{grid-template-columns:1fr 1fr}.columns{grid-template-columns:1fr;gap:0}section,.card{padding:17px}.card strong{font-size:23px}.controls{flex-direction:column}.controls label{width:100%}}</style>
+<main><a href="/">← 투자 연구실 홈</a><p class="tag">SOXL · 보존된 신호 연구 · 운영 전략 미변경</p><h1>신호가 나온 뒤, 실제로 어떻게 움직였을까?</h1><p>돌파·눌림목 신호의 5·15·30분 경로와 비용을 비교하고, 매수 필터가 거른 사건을 확인해요.</p>
+<section class="notice"><h2 id="selection-title">선택 기록 불러오는 중</h2><p id="selection-summary"></p><p>아래 수치는 <b>신호마다 독립적으로 1주를 가정한 평균</b>이며 계좌 수익률이 아니에요. 기존에 관찰한 자료의 재현 확인으로, 새로운 성과 검증이 아니에요.</p><p id="source-note"></p><p id="coverage-note"></p><a href="readiness.html">개발·검증 현황 보기 →</a></section>
+<section><div class="controls"><label>분석 구간<select id="period"><option value="minute_check">뒤 구간 · 토스 1분 재확인</option><option value="train">앞 구간 · 공개 5분봉</option><option value="validation">뒤 구간 · 공개 5분봉</option></select></label><label>신호 종류<select id="pattern"><option value="breakout">돌파</option><option value="pullback">눌림목</option></select></label><label>필터 조합<select id="profile"></select></label><label>진입 후 확인 시간<select id="horizon"><option>5</option><option selected>15</option><option>30</option></select></label></div><p id="period-note"></p></section>
+<div class="cards"><div class="card">신호 표본<strong id="sample"></strong><small id="days"></small></div><div class="card">비용 차감 평균<strong id="mean"></strong><small>가정 진입금액 대비 · 계좌 수익률 아님</small></div><div class="card">이익 사건 비율<strong id="wins"></strong><small>같은 시간 뒤 비용 차감 양수</small></div><div class="card">손절선 우선 도달<strong id="stop"></strong><small id="uncertain"></small></div></div>
+<div class="columns"><section><h2>5·15·30분 뒤 평균</h2><svg id="horizon-chart" viewBox="0 0 480 235" role="img" aria-label="시간별 신호 평균 손익"></svg><p>해당 시간까지 보유하고 다음 봉 시가에 청산한 가정이에요. 손절·추적 청산을 적용한 계좌 결과와 달라요.</p></section><section><h2>보유 중 가격 흔들림</h2><div class="scroll"><table><tbody><tr><td>시간 종료 가격 변화 · 비용 전</td><td id="gross"></td></tr><tr><td>평균 최대 상승</td><td id="mfe"></td></tr><tr><td>평균 최대 하락</td><td id="mae"></td></tr><tr><td>±1R 어느 선에도 안 닿음</td><td id="neither"></td></tr><tr><td>필터로 제외한 사건</td><td id="blocked"></td></tr><tr><td>제외 사건의 평균 손익</td><td id="blocked-mean"></td></tr></tbody></table></div><p>최대 상승은 실제 확보한 이익이 아니에요. 제외 표본의 성과도 실제 계좌에서 피했을 손실을 뜻하지 않아요.</p></section></div>
+<section><h2>필터를 하나씩 빼면?</h2><p>같은 신호 집합에서 전체 적용과 한 조건만 제외한 경우를 비교해요. 수량 예산을 제외한 행은 진단용이며 실제 매수 허용을 뜻하지 않아요.</p><div class="scroll"><table><thead><tr><th>조합</th><th>사건 수</th><th>추가 사건</th><th>평균 순손익</th><th>추가 이익 사건</th><th>추가 손실 사건</th></tr></thead><tbody id="ablation"></tbody></table></div></section>
+<section><h2>시간대별 원시 신호 · 15분 뒤 기준</h2><p>선택한 필터와 관계없이 진입 모양만 비교해요. 시간대를 보고 뒤 구간의 매수 규칙을 다시 고르지는 않았어요.</p><div class="scroll"><table><thead><tr><th>미국 동부 시간</th><th>사건 수</th><th>평균 순손익</th><th>이익 사건 비율</th></tr></thead><tbody id="time-buckets"></tbody></table></div></section>
+<section><h2>개별 신호의 30분 가격 경로</h2><label for="event-selector">조건을 통과한 신호 선택</label><select id="event-selector"></select><svg id="event-chart" viewBox="0 0 1000 300" role="img" aria-label="선택한 사건의 진입 후 가격 경로"></svg><div class="legend">파랑: 봉 종가 경로 · 초록: +1R 목표선 · 빨강: −1R 손절선 · 미래 경로는 사후 분석용</div><p id="event-note"></p></section>
+<section><h2>앞선 구간에서만 선택한 기록</h2><p>15분 종료로 고정한 6개 후보만 비교했어요. 5·30분 결과나 뒤 구간 결과로 종료 시간을 다시 고르지 않았어요.</p><div class="scroll"><table><thead><tr><th>후보</th><th>신호 / 날짜</th><th>평균 순손익</th><th>채택하지 않은 이유</th></tr></thead><tbody id="selection"></tbody></table></div></section>
+<details><summary>신호 정의 · 계산 방법 · 비용과 한계 보기</summary><section><pre id="notes"></pre></section></details><p><a href="/research/cash-first.html">이전 현금 대기·추세 전략 계좌 비교 보기</a></p></main>
+<script id="study-data" type="application/json">__SIGNAL_LAB_DATA__</script><script>
+const D=JSON.parse(document.getElementById('study-data').textContent),$=id=>document.getElementById(id);
+const fmt=(x,d=2)=>x==null?'자료 없음':(x>0?'+':'')+x.toFixed(d)+'%';
+const pct=x=>x==null?'자료 없음':x.toFixed(1)+'%';
+const patternName=x=>x==='breakout'?'돌파':'눌림목';
+for(const [value,label] of Object.entries(D.labels)){const o=new Option(label,value);$('profile').add(o);}
+function selected(){return {p:$('period').value,t:$('pattern').value,f:$('profile').value,h:Number($('horizon').value)}}
+function record(p,t,f,h){return D.report.matrix[p].find(x=>x.pattern===t&&x.profile===f&&x.horizon===h)}
+function passes(e,f){return D.report.protocol.profiles[f].every(k=>e.flags[k])}
+function plot(target,points,lines=[]){
+ const svg=$(target),wide=target==='event-chart',W=wide?1000:480,H=wide?300:235;
+ if(!points.length){svg.innerHTML=`<text x="30" y="90" fill="#64748b">조건을 통과한 신호가 없어요.</text>`;return;}
+ const ys=[0,...points.map(x=>x.y),...lines.map(x=>x.y)],lo=Math.min(...ys)-.15,hi=Math.max(...ys)+.15;
+ const maxX=Math.max(...points.map(x=>x.x),1),xx=x=>60+x/maxX*(W-95),yy=y=>25+(hi-y)/(hi-lo)*(H-70);
+ let markup=[lo,(hi+lo)/2,hi].map(y=>`<line x1="60" x2="${W-35}" y1="${yy(y)}" y2="${yy(y)}" stroke="#e2e8f0"/><text x="4" y="${yy(y)+4}" fill="#64748b" font-size="12">${y.toFixed(2)}%</text>`).join('');
+ markup+=`<line x1="60" x2="${W-35}" y1="${yy(0)}" y2="${yy(0)}" stroke="#94a3b8"/>`;
+ markup+=lines.map(l=>`<line x1="60" x2="${W-35}" y1="${yy(l.y)}" y2="${yy(l.y)}" stroke="${l.color}" stroke-dasharray="6 5"/>`).join('');
+ markup+=`<polyline points="${points.map(x=>`${xx(x.x)},${yy(x.y)}`).join(' ')}" fill="none" stroke="#2563eb" stroke-width="2.5"/>`;
+ markup+=points.filter((_,i)=>!wide||i%5===0).map(x=>`<circle cx="${xx(x.x)}" cy="${yy(x.y)}" r="3" fill="#2563eb"/>`).join('');
+ markup+=[0,15,30].map(x=>`<text x="${xx(x)}" y="${H-12}" fill="#64748b" font-size="12">${x}분</text>`).join('');svg.innerHTML=markup;
+}
+function eventPlot(){const {p}=selected(),e=D.events[p][Number($('event-selector').value)];
+ if(!e||!$('event-selector').options.length){plot('event-chart',[]);$('event-note').textContent='필터를 바꾸면 다른 사건을 확인할 수 있어요.';return;}
+ plot('event-chart',[{x:0,y:0},...e.forward_path.map(x=>({x:x.minute,y:x.close_pct}))],[{y:e.barrier_pct,color:'#0d9488'},{y:-e.barrier_pct,color:'#d44b5c'}]);
+ const label={stop_first:'손절선 우선',target_first:'목표선 우선',ambiguous:'같은 봉에서 양쪽 도달 · 순서 불명',neither:'두 선 모두 미도달'};
+ $('event-note').textContent=[5,15,30].map(h=>`${h}분: 순손익 ${fmt(e.outcomes[h].net_pct)} · ${label[e.outcomes[h].first_barrier]}`).join(' / ');
+}
+function render(){const {p,t,f,h}=selected(),r=record(p,t,f,h);
+ $('period-note').textContent=(p==='train'?D.report.protocol.train:D.report.protocol.validation).join(' ~ ')+' · 이미 이전 연구에서 관찰한 기간 · 같은 패턴은 30분에 한 번만 집계';
+ $('sample').textContent=r.n+'건';$('days').textContent=r.days+'개 거래일에 발생';$('mean').textContent=fmt(r.mean_net_pct);$('mean').className=r.mean_net_pct<0?'loss':'gain';$('wins').textContent=pct(r.win_rate_pct);
+ $('stop').textContent=r.n?pct(r.stop_first_lower_pct)+(r.ambiguous?' ~ '+pct(r.stop_first_upper_pct):''):'자료 없음';$('uncertain').textContent='순서 불명 '+r.ambiguous+'건 · ±1R 기준';
+ $('gross').textContent=fmt(r.mean_price_return_pct);$('mfe').textContent=fmt(r.mean_mfe_pct);$('mae').textContent=fmt(r.mean_mae_pct);$('neither').textContent=r.neither+'건';$('blocked').textContent=r.blocked.n+'건';$('blocked-mean').textContent=fmt(r.blocked.mean_net_pct);
+ plot('horizon-chart',[5,15,30].map(h=>({x:h,y:record(p,t,f,h).mean_net_pct})).filter(x=>x.y!=null));
+ const es=D.events[p].filter(e=>e.pattern===t),full=es.filter(e=>passes(e,'full'));
+ $('ablation').replaceChildren();
+ for(const profile of ['full',...D.report.protocol.filters.map(x=>'without_'+x)]){
+  const row=record(p,t,profile,h),extra=es.filter(e=>passes(e,profile)&&!passes(e,'full'));
+  const tr=document.createElement('tr');
+  for(const value of [D.labels[profile],row.n,extra.length,fmt(row.mean_net_pct),extra.filter(e=>e.outcomes[h].net_pct>0).length,extra.filter(e=>e.outcomes[h].net_pct<0).length]){const td=document.createElement('td');td.textContent=value;tr.append(td)}
+  $('ablation').append(tr);
+ }
+ $('time-buckets').replaceChildren();for(const row of D.report.time_buckets[p].filter(x=>x.pattern===t)){const tr=document.createElement('tr');for(const value of [row.bucket==='early'?'10:30~12:00':'12:00 초과~14:30',row.n,fmt(row.mean_net_pct),pct(row.win_rate_pct)]){const td=document.createElement('td');td.textContent=value;tr.append(td)}$('time-buckets').append(tr)}
+ $('event-selector').replaceChildren();D.events[p].forEach((e,i)=>{if(e.pattern===t&&passes(e,f)){const time=new Date(e.time).toLocaleString('ko-KR',{timeZone:'America/New_York',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});$('event-selector').add(new Option(time+' 미국 동부 · 15분 손익 '+fmt(e.outcomes['15'].net_pct),i));}});eventPlot();
+}
+for(const row of D.report.selection.candidates){const tr=document.createElement('tr');for(const value of [patternName(row.pattern)+' · '+D.labels[row.profile],row.summary.n+'건 / '+row.summary.days+'일',fmt(row.summary.mean_net_pct),row.rejected.join(' · ')||'통과']){const td=document.createElement('td');td.textContent=value;tr.append(td)}$('selection').append(tr)}
+$('selection-title').textContent=D.report.selection.selected?'이번 연구의 채택 결과: 연구용 후보':'이번 연구의 채택 결과: 현금 대기';$('selection-summary').textContent=D.selection_text;$('source-note').textContent=D.source.kind==='verified_archive'?'입력·코드·결과 무결성 확인 · 실행 '+D.source.run_id+' · 완료 '+D.source.completed_at:'이전 보고서 · 실행별 무결성 기록 없음';$('coverage-note').textContent=D.source.coverage?Object.entries(D.source.coverage).map(([key,value])=>({train:'앞 구간',validation:'뒤 구간',minute_check:'토스 1분 확인'}[key]||key)+' '+value.days.length+'일 · '+value.rows.toLocaleString()+'개 준비 봉').join(' / '):'실제 자료 범위의 별도 기록 없음';$('notes').textContent=D.notes;['period','pattern','profile','horizon'].forEach(id=>$(id).addEventListener('change',render));$('event-selector').addEventListener('change',eventPlot);render();
+</script></html>

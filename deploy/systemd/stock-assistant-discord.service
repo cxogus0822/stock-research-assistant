@@ -1,0 +1,16 @@
+[Unit]
+Description=Stock assistant Discord command receiver (no trading or scheduled briefings)
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.discord_bot
+Restart=always
+RestartSec=15
+TimeoutStopSec=20
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

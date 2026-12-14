@@ -1,0 +1,12 @@
+[Unit]
+Description=Deliver Korean briefing at 08:30 KST or after delayed completion
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00 Asia/Seoul
+OnBootSec=90s
+Persistent=true
+AccuracySec=1s
+Unit=stock-assistant-morning-send.service
+
+[Install]
+WantedBy=timers.target

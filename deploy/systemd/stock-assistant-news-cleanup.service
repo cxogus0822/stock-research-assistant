@@ -1,0 +1,12 @@
+[Unit]
+Description=Remove expired domestic news inputs, preserve reports and orders
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.prune_korean_news --apply
+TimeoutStartSec=3min
+UMask=0077
+NoNewPrivileges=true
+Restart=on-failure
+RestartSec=60s

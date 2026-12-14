@@ -1,0 +1,13 @@
+[Unit]
+Description=Archive public Korean news and policy originals (read only)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/soxl-research-terminal
+ExecStart=/opt/soxl-research-terminal/.venv/bin/python -m scripts.collect_korean_news
+TimeoutStartSec=4min
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
