@@ -11,7 +11,7 @@
     },
     {
       "path": ".github/workflows/check.yml",
-      "sha256": "8ea72d509fbc9fac4913063dfcd398087157d84a7c2c42ef95ac497ac8a3f8a9"
+      "sha256": "edb36ddd3323b36d8cc2a2770cc82f65c5e491791ee2656ea157ef4b5d6d53f7"
     },
     {
       "path": ".gitignore",
@@ -19,7 +19,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "2c4df50a1e7fbe21b7afe98c8912506e9907979b8c911e7addb8697f9fc618e1"
+      "sha256": "a5ab98c29e4196de310cd66504d5a5220511a39e6c5139612bacec46e88e42fa"
     },
     {
       "path": "backend/__init__.py",
@@ -647,7 +647,7 @@
     },
     {
       "path": "docs/PUBLIC_RELEASE.md",
-      "sha256": "3d2eb1381f99e466ffdb138d8bddc2d738873f42f375948170db7c966b98541a"
+      "sha256": "bfd9166a768624556357f8342e6c5776e27169d0a6fe67e19545b2cefea232fd"
     },
     {
       "path": "frontend/index.html",

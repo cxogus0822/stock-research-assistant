@@ -83,7 +83,10 @@ chmod 600 .env.analysis
 
 ## 검증
 
+Discord 관련 테스트에는 선택 의존성도 필요합니다. 아래 첫 명령으로 함께 설치합니다.
+
 ```bash
+.venv/bin/python -m pip install 'discord.py==2.7.1'
 .venv/bin/python -B -m pytest tests/test_analysis_providers.py tests/test_briefing_runtime.py tests/test_briefing_auth_alert.py tests/test_morning_checkpoint.py tests/test_morning_screening.py tests/test_us_research_coverage.py tests/test_us_macro.py tests/test_exit_reviews.py tests/test_discord_setup.py tests/test_discord_commands.py tests/test_public_release.py -q
 .venv/bin/python -m scripts.check_public_release
 ```
